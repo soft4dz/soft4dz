@@ -117,3 +117,11 @@
     btn.disabled = false;
   });
 })();
+
+// Ouverture locale (double-clic sur index.html) : les liens de langue pointent vers le fichier index.html
+if (location.protocol === 'file:') {
+  document.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (/^(\.\.?\/|ar\/|en\/|\.\.\/(ar|en)\/)$/.test(h) || h === './' || h === '../') a.setAttribute('href', h + 'index.html');
+  });
+}
