@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://soft4dz.com/sitemap.xml
+Sitemap: https://store.soft4dz.com/sitemap.xml
