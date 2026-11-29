@@ -1,8 +1,20 @@
-# Forcer HTTPS et le domaine sans www
+# Site agence soft4dz.com
 RewriteEngine On
+
+# HTTPS et domaine sans www
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://soft4dz.com%{REQUEST_URI} [L,R=301]
+
+# ---- Ancienne boutique : tout part vers store.soft4dz.com (même chemin, même paramètres) ----
+# Pages en français de la boutique (le site agence français est à la racine "/")
+RewriteRule ^fr(/.*)?$ https://store.soft4dz.com/fr$1 [L,R=301,QSA]
+# Pages boutique en arabe et en anglais (les accueils /ar/ et /en/ restent ceux du site agence)
+RewriteRule ^(ar|en)/(produit|panier|paiement|connexion|mon-compte|commande|suivi|guide-office|confidentialite|conditions)(/.*)?$ https://store.soft4dz.com/$1/$2$3 [L,R=301,QSA]
+# Administration, API, webhooks de paiement, images produits
+# (Google OAuth : déclarer aussi https://store.soft4dz.com/api/auth/callback/google chez Google AVANT la bascule)
+RewriteRule ^(admin|api|media)(/.*)?$ https://store.soft4dz.com/$1$2 [L,R=301,QSA]
+RewriteRule ^assets/products/(.*)$ https://store.soft4dz.com/assets/products/$1 [L,R=301]
 
 # Cache long pour les fichiers statiques
 <IfModule mod_expires.c>
