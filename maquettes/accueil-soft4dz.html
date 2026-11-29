@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOFT4DZ — Sites web et logiciels sur mesure</title>
+<meta name="description" content="Agence SOFT4DZ à Alger : création de sites web, applications et logiciels sur mesure, et logiciels prêts à l'emploi pour les entreprises algériennes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14284b; --blue:#2559a8; --teal:#1f9a7a; --orange:#e07b1f;
+  --violet:#6b4fd8; --ink:#172033; --muted:#5b6578; --line:#e4e8f0;
+  --bg:#f6f8fc; --card:#fff; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:.95rem;transition:.2s}
+.btn-or{background:var(--orange);color:#fff;box-shadow:0 8px 20px -8px rgba(224,123,31,.7)}
+.btn-or:hover{transform:translateY(-1px)}
+.btn-gh{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn-out{border:1.5px solid var(--line);background:#fff}
+
+/* Barre des espaces */
+.topbar{background:var(--navy);color:#cfd8ea;font-size:.8rem}
+.topbar .w{display:flex;justify-content:space-between;align-items:center;height:36px}
+.spaces{display:flex;gap:18px}
+.spaces a:hover,.spaces a.on{color:#fff}
+.spaces a.on{font-weight:600}
+.lang a{padding:3px 8px;border-radius:6px}.lang a.on{background:#fff;color:var(--navy);font-weight:600}
+
+/* En-tête */
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header .w{display:flex;align-items:center;gap:28px;height:74px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.35rem;letter-spacing:.5px;color:var(--navy)}
+.brand img{height:38px}
+nav.main{display:flex;gap:24px;font-weight:500;font-size:.95rem;margin-left:auto;align-items:center}
+nav.main a:hover{color:var(--blue)}
+.ext{font-size:.75em;opacity:.55;margin-left:2px}
+.burger{display:none;margin-left:auto;font-size:1.6rem;background:none;border:0}
+
+/* Hero */
+.hero{background:linear-gradient(120deg,var(--navy) 0%,var(--blue) 55%,var(--teal) 100%);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.pill{display:inline-block;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-size:.82rem;margin-bottom:18px}
+.hero h1{font-size:2.9rem;line-height:1.15;font-weight:800;margin-bottom:18px}
+.hero h1 span{color:#ffc58a}
+.hero p.lead{font-size:1.1rem;opacity:.9;max-width:560px;margin-bottom:28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;margin-top:36px;font-size:.88rem;opacity:.9}
+.trust b{display:block;font-size:1.5rem}
+.mock{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:18px;backdrop-filter:blur(6px)}
+.mock .bar{display:flex;gap:6px;margin-bottom:12px}.mock .bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.45)}
+.mock .row{height:12px;border-radius:6px;background:rgba(255,255,255,.25);margin:10px 0}
+.mock .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.mock .grid div{height:70px;border-radius:12px;background:rgba(255,255,255,.18)}
+.mock .chart{height:90px;border-radius:12px;margin-top:12px;background:linear-gradient(180deg,rgba(255,197,138,.5),rgba(255,255,255,.08))}
+
+/* Sections */
+section{padding:80px 0}
+.st{text-align:center;max-width:680px;margin:0 auto 44px}
+.st small{color:var(--orange);font-weight:600;letter-spacing:1px;text-transform:uppercase;font-size:.78rem}
+.st h2{font-size:2.05rem;line-height:1.25;margin:6px 0 10px}
+.st p{color:var(--muted)}
+
+/* Univers */
+.univ{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.u{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;transition:.2s;border-top:4px solid var(--c)}
+.u:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(20,40,75,.35)}
+.u .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.6rem;background:color-mix(in srgb,var(--c) 12%,#fff);margin-bottom:16px}
+.u h3{font-size:1.15rem;margin-bottom:6px}
+.u p{color:var(--muted);font-size:.92rem;flex:1}
+.u .go{margin-top:18px;font-weight:600;color:var(--c);font-size:.92rem}
+.u .dom{font-size:.75rem;color:var(--muted);margin-top:4px}
+
+/* Services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.s{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.s .ic{font-size:1.7rem;margin-bottom:12px}
+.s h3{font-size:1.08rem;margin-bottom:6px}
+.s p{color:var(--muted);font-size:.92rem}
+.s .from{margin-top:14px;font-size:.85rem;color:var(--blue);font-weight:600}
+
+/* Logiciels */
+.soft-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.softs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sw{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--bg)}
+.sw .shot{height:150px;background:linear-gradient(135deg,var(--c1),var(--c2));display:grid;place-items:center;color:#fff;font-weight:700;font-size:1.2rem}
+.sw .b{padding:20px}
+.sw h3{font-size:1.05rem}
+.sw p{color:var(--muted);font-size:.9rem;margin:6px 0 14px}
+.sw .acts{display:flex;gap:10px}
+.sw .btn{padding:9px 14px;font-size:.85rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;padding:3px 10px;border-radius:99px;background:#e8f6f1;color:var(--teal);margin-bottom:8px}
+
+/* Processus */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{position:relative;padding:22px;background:#fff;border-radius:var(--r);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:12px}
+.step h3{font-size:1rem}.step p{color:var(--muted);font-size:.88rem}
+
+/* Réalisations */
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ref{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ref .img{height:170px;background:var(--bg) linear-gradient(135deg,#dfe7f5,#f1f4fa);display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+.ref .b{padding:16px 20px}.ref small{color:var(--orange);font-weight:600}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff;border-radius:26px;padding:52px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.cta h2{font-size:1.9rem;line-height:1.25}.cta p{opacity:.85;margin-top:6px}
+
+/* Pied de page commun */
+footer{background:var(--navy);color:#c3cde0;padding:60px 0 24px;margin-top:80px;font-size:.9rem}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;margin-bottom:14px;font-size:.95rem}
+footer li{list-style:none;margin:8px 0}
+footer a:hover{color:#fff}
+.fspaces a{display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;font-size:.8rem}
+.note{position:fixed;bottom:14px;left:14px;background:#111a;color:#fff;font-size:.75rem;padding:6px 10px;border-radius:8px}
+
+/* Mobile */
+@media (max-width:900px){
+  nav.main,.topbar .spaces{display:none}
+  .burger{display:block}
+  .hero{padding:56px 0 64px}
+  .hero .w,.univ,.svc,.softs,.steps,.refs,.fg{grid-template-columns:1fr}
+  .hero h1{font-size:2.1rem}
+  .mock{display:none}
+  .univ{grid-template-columns:1fr 1fr;gap:12px}
+  .u{padding:18px}.u p{font-size:.84rem}
+  .st h2{font-size:1.6rem}
+  section{padding:56px 0}
+  .cta{flex-direction:column;align-items:flex-start;padding:32px}
+  .trust{gap:18px}
+}
+</style>
+</head>
+<body>
+
+<!-- Barre des espaces : présente sur les 4 sites -->
+<div class="topbar"><div class="w">
+  <div class="spaces">
+    <a class="on" href="https://soft4dz.com">Agence</a>
+    <a href="https://store.soft4dz.com">Boutique</a>
+    <a href="https://formation.soft4dz.com">Formation</a>
+    <a href="https://academie.soft4dz.com">Académie</a>
+  </div>
+  <div class="lang"><a class="on" href="/fr">FR</a><a href="/ar">عربي</a><a href="/en">EN</a></div>
+</div></div>
+
+<header><div class="w">
+  <a class="brand" href="/"><img src="https://soft4dz.com/logo.png" alt="">SOFT4DZ</a>
+  <nav class="main">
+    <a href="/services">Services ▾</a>
+    <a href="/logiciels">Logiciels</a>
+    <a href="/realisations">Réalisations</a>
+    <a href="https://formation.soft4dz.com">Formation<span class="ext">↗</span></a>
+    <a href="https://academie.soft4dz.com">Académie<span class="ext">↗</span></a>
+    <a href="https://store.soft4dz.com">Boutique<span class="ext">↗</span></a>
+    <a class="btn btn-or" href="/devis">Demander un devis</a>
+  </nav>
+  <button class="burger" aria-label="Menu">☰</button>
+</div></header>
+
+<!-- Hero -->
+<div class="hero"><div class="w">
+  <div>
+    <span class="pill">🇩🇿 Agence digitale à Alger</span>
+    <h1>Vos <span>sites web</span> et <span>logiciels</span> sur mesure</h1>
+    <p class="lead">Nous concevons des sites, des applications et des logiciels de gestion pensés pour les entreprises algériennes, et nous les maintenons dans la durée.</p>
+    <div class="ctas">
+      <a class="btn btn-or" href="/devis">Demander un devis gratuit</a>
+      <a class="btn btn-gh" href="/logiciels">Voir nos logiciels</a>
+    </div>
+    <div class="trust">
+      <div><b>[XX]+</b>projets livrés</div>
+      <div><b>[XX]</b>logiciels en service</div>
+      <div><b>7j/7</b>support WhatsApp</div>
+    </div>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="row" style="width:60%"></div><div class="row" style="width:85%"></div>
+    <div class="grid"><div></div><div></div><div></div></div>
+    <div class="chart"></div>
+  </div>
+</div></div>
+
+<!-- Nos univers -->
+<section><div class="w">
+  <div class="st"><small>Nos univers</small><h2>Tout le digital, au même endroit</h2><p>Un seul compte SOFT4DZ pour nos quatre espaces.</p></div>
+  <div class="univ">
+    <a class="u" style="--c:var(--blue)" href="/devis">
+      <div class="ic">💻</div><h3>Développement</h3>
+      <p>Sites web, applications et logiciels sur mesure pour votre activité.</p>
+      <span class="go">Demander un devis →</span><span class="dom">soft4dz.com</span>
+    </a>
+    <a class="u" style="--c:var(--orange)" href="https://store.soft4dz.com">
+      <div class="ic">🛒</div><h3>Boutique</h3>
+      <p>Licences Windows, Office, antivirus et abonnements, livrés rapidement.</p>
+      <span class="go">Visiter la boutique →</span><span class="dom">store.soft4dz.com</span>
+    </a>
+    <a class="u" style="--c:var(--teal)" href="https://formation.soft4dz.com">
+      <div class="ic">🎓</div><h3>Formation</h3>
+      <p>Sessions en présentiel à Alger, pour particuliers et entreprises.</p>
+      <span class="go">Voir les sessions →</span><span class="dom">formation.soft4dz.com</span>
+    </a>
+    <a class="u" style="--c:var(--violet)" href="https://academie.soft4dz.com">
+      <div class="ic">📚</div><h3>Académie</h3>
+      <p>Cours en ligne et certificats, à votre rythme, partout en Algérie.</p>
+      <span class="go">Découvrir les cours →</span><span class="dom">academie.soft4dz.com</span>
+    </a>
+  </div>
+</div></section>
+
+<!-- Services -->
+<section style="padding-top:0"><div class="w">
+  <div class="st"><small>Services</small><h2>Ce que nous développons pour vous</h2></div>
+  <div class="svc">
+    <div class="s"><div class="ic">🌐</div><h3>Site vitrine</h3><p>Présentez votre entreprise avec un site rapide, bilingue et bien référencé.</p><div class="from">À partir de [prix] DA →</div></div>
+    <div class="s"><div class="ic">🛍️</div><h3>Site e-commerce</h3><p>Vendez en ligne avec paiement CIB, Edahabia ou à la livraison.</p><div class="from">À partir de [prix] DA →</div></div>
+    <div class="s"><div class="ic">⚙️</div><h3>Application web</h3><p>Plateformes, portails clients, réservations : vos processus en ligne.</p><div class="from">Sur devis →</div></div>
+    <div class="s"><div class="ic">📱</div><h3>Application mobile</h3><p>Applications Android et iOS connectées à votre activité.</p><div class="from">Sur devis →</div></div>
+    <div class="s"><div class="ic">📊</div><h3>Logiciel sur mesure</h3><p>Gestion de stock, facturation, RH, ERP adaptés à votre organisation.</p><div class="from">Sur devis →</div></div>
+    <div class="s"><div class="ic">🛡️</div><h3>Maintenance et hébergement</h3><p>Mises à jour, sauvegardes, sécurité et support pour vos projets.</p><div class="from">Forfaits mensuels →</div></div>
+  </div>
+</div></section>
+
+<!-- Logiciels prêts à l'emploi -->
+<section class="soft-bg"><div class="w">
+  <div class="st"><small>Nos logiciels</small><h2>Des logiciels prêts à l'emploi</h2><p>Développés par SOFT4DZ, installés et pris en main en quelques jours.</p></div>
+  <div class="softs">
+    <div class="sw" style="--c1:#2559a8;--c2:#1f9a7a"><div class="shot">[Logiciel 1]</div><div class="b"><span class="tag">Gestion</span><h3>[Nom du logiciel]</h3><p>[Une phrase : à qui il sert et ce qu'il résout.]</p><div class="acts"><a class="btn btn-or" href="#">Demander une démo</a><a class="btn btn-out" href="#">Tarifs</a></div></div></div>
+    <div class="sw" style="--c1:#14284b;--c2:#6b4fd8"><div class="shot">[Logiciel 2]</div><div class="b"><span class="tag">Commerce</span><h3>[Nom du logiciel]</h3><p>[Une phrase : à qui il sert et ce qu'il résout.]</p><div class="acts"><a class="btn btn-or" href="#">Demander une démo</a><a class="btn btn-out" href="#">Tarifs</a></div></div></div>
+    <div class="sw" style="--c1:#e07b1f;--c2:#c2410c"><div class="shot">[Logiciel 3]</div><div class="b"><span class="tag">Services</span><h3>[Nom du logiciel]</h3><p>[Une phrase : à qui il sert et ce qu'il résout.]</p><div class="acts"><a class="btn btn-or" href="#">Demander une démo</a><a class="btn btn-out" href="#">Tarifs</a></div></div></div>
+  </div>
+</div></section>
+
+<!-- Méthode -->
+<section><div class="w">
+  <div class="st"><small>Méthode</small><h2>Comment se déroule votre projet</h2></div>
+  <div class="steps">
+    <div class="step"><h3>Échange et devis</h3><p>Nous écoutons votre besoin et vous envoyons un devis clair sous 48 h.</p></div>
+    <div class="step"><h3>Maquette</h3><p>Vous validez le design avant le moindre développement.</p></div>
+    <div class="step"><h3>Développement</h3><p>Livraisons régulières, vous suivez l'avancement.</p></div>
+    <div class="step"><h3>Mise en ligne et suivi</h3><p>Formation de votre équipe, maintenance et support.</p></div>
+  </div>
+</div></section>
+
+<!-- Réalisations -->
+<section style="padding-top:0"><div class="w">
+  <div class="st"><small>Réalisations</small><h2>Ils nous ont fait confiance</h2></div>
+  <div class="refs">
+    <div class="ref"><div class="img">[Capture du projet]</div><div class="b"><small>Site e-commerce</small><h3>[Client]</h3></div></div>
+    <div class="ref"><div class="img">[Capture du projet]</div><div class="b"><small>Logiciel de gestion</small><h3>[Client]</h3></div></div>
+    <div class="ref"><div class="img">[Capture du projet]</div><div class="b"><small>Site vitrine</small><h3>[Client]</h3></div></div>
+  </div>
+</div></section>
+
+<!-- CTA -->
+<div class="w"><div class="cta">
+  <div><h2>Un projet en tête ?</h2><p>Parlons-en : devis gratuit et sans engagement.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-or" href="/devis">Demander un devis</a><a class="btn btn-gh" href="#">WhatsApp</a></div>
+</div></div>
+
+<!-- Pied de page commun aux 4 sites -->
+<footer><div class="w">
+  <div class="fg">
+    <div><div class="brand" style="color:#fff;margin-bottom:12px"><img src="https://soft4dz.com/logo.png" alt="">SOFT4DZ</div><p>Agence digitale à Alger : développement, logiciels, boutique et formation.</p></div>
+    <div><h4>Services</h4><ul><li><a href="#">Site vitrine</a></li><li><a href="#">E-commerce</a></li><li><a href="#">Logiciels</a></li><li><a href="#">Sur mesure</a></li></ul></div>
+    <div class="fspaces"><h4>Nos espaces</h4><ul>
+      <li><a href="https://soft4dz.com" style="--c:var(--blue)"><span class="dot"></span>Agence</a></li>
+      <li><a href="https://store.soft4dz.com" style="--c:var(--orange)"><span class="dot"></span>Boutique</a></li>
+      <li><a href="https://formation.soft4dz.com" style="--c:var(--teal)"><span class="dot"></span>Formation</a></li>
+      <li><a href="https://academie.soft4dz.com" style="--c:var(--violet)"><span class="dot"></span>Académie</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>WhatsApp</li><li>contact@soft4dz.com</li><li>Staoueli, Alger</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 SOFT4DZ. Tous droits réservés.</span><span>Mentions légales · Confidentialité</span></div>
+</div></footer>
+
+</body>
+</html>
